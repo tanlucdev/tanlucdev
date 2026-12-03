@@ -2,10 +2,6 @@
   "days": [
     {
       "count": 0,
-      "date": "2025-11-27"
-    },
-    {
-      "count": 0,
       "date": "2025-11-28"
     },
     {
@@ -1481,18 +1477,22 @@
       "date": "2026-12-01"
     },
     {
-      "count": 2,
+      "count": 13,
       "date": "2026-12-02"
+    },
+    {
+      "count": 8,
+      "date": "2026-12-03"
     }
   ],
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "stats": {
     "best_day": {
       "count": 75,
       "date": "2026-11-06"
     },
-    "current_streak": 112,
-    "longest_streak": 112,
+    "current_streak": 113,
+    "longest_streak": 113,
     "monthly_totals": {
       "2025-11": 0,
       "2025-12": 0,
@@ -1507,9 +1507,9 @@
       "2026-09": 249,
       "2026-10": 171,
       "2026-11": 248,
-      "2026-12": 10
+      "2026-12": 29
     },
-    "total": 1101
+    "total": 1120
   },
   "username": "tanlucdev"
 }
