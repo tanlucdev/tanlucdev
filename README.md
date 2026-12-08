@@ -26,7 +26,7 @@
 
 <p><b>Software Engineer</b></p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-luc.works-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://luc.works/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-tanluc.dev-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://tanluc.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tanlucdev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanlucdev/)
 [![Email](https://img.shields.io/badge/Email-tanlucdev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanlucdev@gmail.com)
 
