@@ -1,11 +1,5 @@
 <div align="center">
 
-<h3><code>tanlucdev@github ~ $ ./contributions.sh</code></h3>
-
-<img src="https://cdn.jsdelivr.net/gh/tanlucdev/tanlucdev@main/contrib-heatmap.svg?v=20260905a" width="860" alt="GitHub contribution heatmap">
-
-<br>
-
 <h2><code>tanlucdev@github ~ $ whoami</code></h2>
 
 <table>
